@@ -74,6 +74,9 @@ The project demonstrates the baseline GAN setup, identifies training issues, and
 Result:
 - Generated images show recognizable digit patterns
 
+<img width="423" height="424" alt="image" src="https://github.com/user-attachments/assets/c90ea60d-b12c-4e4e-963a-19094496b1f0" />
+
+
 ---
 
 ## Key Challenges
